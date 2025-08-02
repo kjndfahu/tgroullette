@@ -1,0 +1,47 @@
+import type { Config } from "tailwindcss";
+
+const config: Config = {
+  content: [
+    "./src/pages/**/*.{js,ts,jsx,tsx,mdx}",
+    "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
+    "./src/app/**/*.{js,ts,jsx,tsx,mdx}",
+    "./src/**/*.{js,ts,jsx,tsx,mdx}",
+    './app/**/*.{js,ts,jsx,tsx}',
+  ],
+  theme: {
+    extend: {
+      screens: {
+        xxl: "1850px",
+        xl: "1600px",
+        lg: "1380px",
+        mdbvp: "1280px",
+        md: "1100px",
+        mds: "800px",
+        sml: "650px",
+        sm: "480px",
+        s:"380px"
+      },
+      colors: {
+        background: "var(--background)",
+        foreground: "var(--foreground)",
+      },
+      backgroundImage: {
+        fortunebtn: "linear-gradient(90deg, rgba(65, 79, 134, 0.3) 0%, rgba(0, 152, 234, 0.3) 100%)"
+      },
+      animation: {
+        'slow-pulse': 'slowPulse 4s ease-in-out infinite',
+      },
+      keyframes: {
+        slowPulse: {
+          '0%, 100%': { opacity: '0.19' },
+          '50%': { opacity: '0.4' },
+        },
+      },
+      boxShadow: {
+        'custom': '0px 4px 4px 0px rgba(0, 0, 0, 0.25)',
+      },
+    }
+  },
+  plugins: [],
+};
+export default config;
